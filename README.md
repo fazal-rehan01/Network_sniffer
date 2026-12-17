@@ -1,4 +1,4 @@
-# Code-Alpha-Network_sniffer
+# Network_sniffer
 
 A simple, easy-to-read network packet sniffer built with Python and Scapy. 
 This project is designed for beginners to learn how network packets are structured and how to capture them in real-time.
